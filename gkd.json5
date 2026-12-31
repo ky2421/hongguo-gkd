@@ -1,0 +1,51 @@
+{
+  id: 20261231,
+  name: '红果短剧跳广告（晓晓楠）',
+  version: 5,
+  author: '晓晓楠',
+  apps: [
+    {
+      id: 'com.phoenix.read',
+      name: '红果免费短剧',
+      groups: [
+        {
+          key: 0,
+          name: '开屏广告-自动跳过',
+          desc: '自动点击跳过按钮',
+          actionMaximum: 1,
+          matchTime: 10000,
+          resetMatch: 'app',
+          rules: [
+            {
+              matches: '[text*="跳过"][text.length<10][visibleToUser=true]',
+              fastQuery: true,
+            },
+          ],
+        },
+        {
+          key: 1,
+          name: '功能类-短剧广告上滑',
+          desc: '倒计时期间就开始尝试上滑，解锁瞬间滑走',
+          actionDelay: 0,
+          actionCd: 600,
+          fastQuery: true,
+          activityIds: [
+            'com.dragon.read.component.shortvideo.impl.ShortSeriesActivity',
+            'com.dragon.read.component.shortvideo.impl.fullscreen.ShortSeriesLandActivity',
+          ],
+          rules: [
+            {
+              action: 'swipe',
+              swipeArg: {
+                start: { x: 'screenWidth/2', y: 'screenHeight*0.7' },
+                end: { x: 'screenWidth/2', y: 'screenHeight*0.3' },
+                duration: 200,
+              },
+              matches: '[text*="可继续上滑观看短剧" || text^="上滑继续" || desc*="可继续上滑观看短剧"][visibleToUser=true]',
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
