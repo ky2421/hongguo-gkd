@@ -7,7 +7,8 @@
 - 短剧倒计时广告：倒计时期间每 0.6 秒尝试上滑，解锁瞬间滑走，不误跳广告后的下一集
 
 ## 导入
-GKD → 订阅 → 右下角 +，粘贴以下任一链接：
+GKD → 订阅 → 右下角 +，粘贴以下任一链接（国内优先用镜像链接，jsDelivr 有时会被重置）：
+- https://gh-proxy.com/https://raw.githubusercontent.com/ky2421/hongguo-gkd/main/gkd.json5
 - https://cdn.jsdelivr.net/gh/ky2421/hongguo-gkd@main/gkd.json5
 - https://raw.githubusercontent.com/ky2421/hongguo-gkd/main/gkd.json5
 
