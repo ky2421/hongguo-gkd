@@ -1,2 +1,15 @@
-# hongguo-gkd
-红果免费短剧 GKD 跳广告规则：开屏跳过 + 倒计时广告快速上滑
+# 红果短剧 GKD 跳广告规则
+
+针对红果免费短剧（com.phoenix.read）的 GKD 订阅规则，真机实测可用。
+
+## 功能
+- 开屏广告自动点击「跳过」
+- 短剧倒计时广告：倒计时期间每 0.6 秒尝试上滑，解锁瞬间滑走，不误跳广告后的下一集
+
+## 导入
+GKD → 订阅 → 右下角 +，粘贴以下任一链接：
+- https://cdn.jsdelivr.net/gh/ky2421/hongguo-gkd@main/gkd.json5
+- https://raw.githubusercontent.com/ky2421/hongguo-gkd/main/gkd.json5
+
+## 说明
+广告倒计时由 App 控制，规则无法缩短倒计时，只能在可跳过时立即上滑。仅供个人学习使用。
