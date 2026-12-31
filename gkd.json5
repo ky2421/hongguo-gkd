@@ -1,7 +1,7 @@
 {
   id: 20261231,
   name: '红果短剧跳广告（晓晓楠）',
-  version: 5,
+  version: 6,
   author: '晓晓楠',
   apps: [
     {
@@ -25,9 +25,9 @@
         {
           key: 1,
           name: '功能类-短剧广告上滑',
-          desc: '倒计时期间就开始尝试上滑，解锁瞬间滑走',
+          desc: '倒计时期间就开始尝试上滑，解锁瞬间滑走；含小游戏广告',
           actionDelay: 0,
-          actionCd: 600,
+          actionCd: 500,
           fastQuery: true,
           activityIds: [
             'com.dragon.read.component.shortvideo.impl.ShortSeriesActivity',
@@ -41,7 +41,16 @@
                 end: { x: 'screenWidth/2', y: 'screenHeight*0.3' },
                 duration: 200,
               },
-              matches: '[text*="可继续上滑观看短剧" || text^="上滑继续" || desc*="可继续上滑观看短剧"][visibleToUser=true]',
+              matches: '[text*="可继续上滑" || text*="上滑继续" || desc*="可继续上滑" || desc*="上滑继续"][visibleToUser=true]',
+            },
+            {
+              action: 'swipe',
+              swipeArg: {
+                start: { x: 'screenWidth/2', y: 'screenHeight*0.7' },
+                end: { x: 'screenWidth/2', y: 'screenHeight*0.3' },
+                duration: 200,
+              },
+              matches: '[text="点击进入游戏" || text*="人在玩"][visibleToUser=true]',
             },
           ],
         },
